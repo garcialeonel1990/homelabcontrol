@@ -14,6 +14,8 @@ const SERVICES = [
   { name: "Portainer", description: "Gestion de Docker", port: "9443", color: "bg-tech-purple", protocol: "https", path: "/#!/home", icon: "PT" },
   { name: "CleanUpArr", description: "Limpieza automatica", port: "11011", color: "bg-tech-green", protocol: "http", path: "", icon: "CU" },
   { name: "Youtarr", description: "Descargar videos de YouTube", port: "3087/downloads/manual", color: "bg-tech-red", protocol: "http", path: "", icon: "YT" },
+  { name: "Profilarr", description: "Gestion de perfiles de calidad", port: "6868", color: "bg-tech-purple", protocol: "http", path: "", icon: "PF" },
+  { name: "Reclaimerr", description: "Limpieza de contenido multimedia", port: "8000", color: "bg-tech-orange", protocol: "http", path: "", icon: "RC" },
 
 ];
 
