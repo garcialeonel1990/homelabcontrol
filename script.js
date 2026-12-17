@@ -9,7 +9,7 @@ const SERVICES = [
   { name: "Radarr", description: "Gestion de peliculas", port: "7878", color: "bg-tech-yellow", protocol: "http", path: "", icon: "RD" },
   { name: "Prowlarr", description: "Gestion de indexadores", port: "9696", color: "bg-tech-orange", protocol: "http", path: "", icon: "PR" },
   { name: "Jellyfin", description: "Gestor multimedia", port: "8096", color: "bg-tech-cyan", protocol: "http", path: "", icon: "JF" },
-  { name: "Transmission", description: "Cliente Torrent", port: "9091", color: "bg-tech-red", protocol: "http", path: "", icon: "TR" },
+  { name: "Unmanic", description: "Procesamiento multimedia", port: "8888", color: "bg-tech-purple", protocol: "http", path: "/unmanic/ui/dashboard/", icon: "UM" },
   { name: "Chromium", description: "Navegador web", port: "3001", color: "bg-tech-orange", protocol: "https", path: "", icon: "CR" },
   { name: "Portainer", description: "Gestion de Docker", port: "9443", color: "bg-tech-purple", protocol: "https", path: "/#!/home", icon: "PT" },
   { name: "CleanUpArr", description: "Limpieza automatica", port: "11011", color: "bg-tech-green", protocol: "http", path: "", icon: "CU" },
